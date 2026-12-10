@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PhonePe Payment Insights</title><link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script></head><body>
+<header><h1>PhonePe Payment Insights</h1><div>
+<select id="month"></select><select id="status"></select>
+<label class="btn">Load Excel<input id="file" type="file" accept=".xlsx" hidden></label>
+<button class="btn" id="export">Export CSV</button><button class="btn" id="theme">Dark / Light</button></div></header>
+<p id="note">Showing random SAMPLE data. Load your Excel file to see real figures.</p>
+<section id="kpis"></section>
+<main><article class="wide"><h2>Monthly transaction value</h2><canvas id="trend"></canvas></article>
+<article><h2>Top 5 services by value</h2><canvas id="service"></canvas></article>
+<article><h2>Value by service type</h2><canvas id="type"></canvas></article>
+<article><h2>Users by age segment</h2><canvas id="age"></canvas></article>
+<article><h2>Weekday vs weekend</h2><canvas id="week"></canvas></article></main>
+<script src="app.js"></script></body></html>

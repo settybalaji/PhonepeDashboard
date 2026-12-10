@@ -1,0 +1,15 @@
+:root{--bg:#f4f0fb;--card:#fff;--text:#21123d}
+.dark{--bg:#170c2b;--card:#26164a;--text:#f1eaff}
+body{margin:0;padding:20px;background:var(--bg);color:var(--text);font-family:system-ui,sans-serif;transition:.4s}
+header{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;background:linear-gradient(120deg,#5f259f,#8e44d6,#5f259f);background-size:200%;animation:flow 6s infinite alternate;color:#fff;padding:12px 20px;border-radius:14px}
+h1{margin:0;font-size:22px}h2{font-size:15px}
+.btn,select{padding:8px 12px;margin:2px;border:0;border-radius:8px;background:#fff;color:#5f259f;cursor:pointer;display:inline-block}
+#kpis,main{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:14px}
+main{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+#kpis div,article{background:var(--card);padding:16px;border-radius:14px;box-shadow:0 4px 14px #0002;animation:rise .7s both;transition:transform .25s;min-width:0}
+#kpis div:hover,article:hover{transform:translateY(-5px)}
+#kpis b{display:block;font-size:26px}.wide{grid-column:1/-1}
+canvas{max-height:260px}
+@keyframes rise{from{opacity:0;translate:0 30px}}
+@keyframes flow{to{background-position:100%}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
